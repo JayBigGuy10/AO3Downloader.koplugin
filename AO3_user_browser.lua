@@ -7,7 +7,7 @@ local logger = require("logger")
 local InfoMessage = require("ui/widget/infomessage")
 local MenuStack = require("menu_stack")
 local AO3Manager = require("AO3_manager")
-local FanficBrowser = require("fanficbrowser")
+local FanficBrowser = require("fanfic_browser")
 
 local AO3UserBrowser = {
     Fanfic = nil,
