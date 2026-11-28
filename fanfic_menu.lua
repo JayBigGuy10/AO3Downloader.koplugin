@@ -1,6 +1,6 @@
 local _ = require("gettext")
 local FanficSearch = require("fanfic_search")
-local FanficBrowser = require("fanficbrowser")
+local FanficBrowser = require("fanfic_browser")
 local Config = require("fanfic_config")
 local UIManager = require("ui/uimanager")
 local DownloadedFanficsMenu = require("downloaded_fanfics_menu")
